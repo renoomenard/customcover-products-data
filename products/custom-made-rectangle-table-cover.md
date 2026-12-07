@@ -70,7 +70,7 @@ specs:
   - label: Number of measurements
     value: Three (width, depth, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Measure the longest side of the tabletop from one outer edge to the other for width. If the tabletop has a lip or overhang, measure to the outer edge of that.

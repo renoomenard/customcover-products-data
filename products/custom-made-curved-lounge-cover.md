@@ -82,7 +82,7 @@ specs:
   - label: Number of measurements
     value: Three (chord length, depth, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Length is the chord measurement — stretch your tape in a straight line from the outer end of one arm to the outer end of the other, as if cutting across the arc. Do not follow the curve.

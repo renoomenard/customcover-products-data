@@ -79,7 +79,7 @@ specs:
   - label: Number of measurements
     value: Three (width, depth, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Measure width at the widest point of the setting, with stools pushed in as far as they go under or against the table.

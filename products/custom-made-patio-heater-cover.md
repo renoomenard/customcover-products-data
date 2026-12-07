@@ -73,7 +73,7 @@ specs:
   - label: Number of measurements
     value: Two (diameter, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Diameter is measured at the widest point of the heater — almost always across the mushroom reflector head at the top. Measure directly across from edge to edge.

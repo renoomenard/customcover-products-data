@@ -79,7 +79,7 @@ specs:
   - label: Number of measurements
     value: Three (width, height, depth)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Measure the full outside width of the TV frame from edge to edge. Do not use the screen size in inches — that is the diagonal measurement of the display area, not the frame width.

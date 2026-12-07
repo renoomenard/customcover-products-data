@@ -80,7 +80,7 @@ specs:
   - label: Number of measurements
     value: 3 (Width, Depth, Height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Measure the pod only. Ignore the stand, base, and any hanging hardware.

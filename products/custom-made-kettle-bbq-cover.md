@@ -85,7 +85,7 @@ specs:
   - label: Number of measurements
     value: Two (diameter, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Measure the diameter at the widest point of the kettle body — this is usually at the bowl, not at the lid or the base ring.

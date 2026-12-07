@@ -91,7 +91,7 @@ specs:
   - label: Number of measurements
     value: Three (width, depth, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Width is the widest measurement of the fireplace unit at its broadest point, including any handles, legs, or base plate that extend outward.

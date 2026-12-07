@@ -73,7 +73,7 @@ specs:
   - label: Number of measurements
     value: Three (width, depth, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Width is taken from the outside edge of one armrest to the outside edge of the other. If the chair has no armrests, measure from the widest point of the seat.

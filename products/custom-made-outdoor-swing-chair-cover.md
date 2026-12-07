@@ -76,7 +76,7 @@ specs:
   - label: Number of measurements
     value: Three (width, depth, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Measure width at the widest point of the seat pod from one outer side to the other. On egg-shaped or teardrop pods, this is usually at the shoulder or mid-section of the chair.

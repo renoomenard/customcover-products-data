@@ -70,7 +70,7 @@ specs:
   - label: Number of measurements
     value: Three (length, width, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Measure the full length of the sun lounge from the very end of the footrest to the top of the headrest section. Include any fixed armrests that extend beyond the frame length.

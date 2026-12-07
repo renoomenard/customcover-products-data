@@ -90,7 +90,7 @@ specs:
   - label: Number of measurements
     value: Six (two lengths, one height, two depths, one chaise height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Almost any corner lounge shape can be matched. The two returns of the L do not need to be equal lengths — we will build each side to whatever you measure.

@@ -70,7 +70,7 @@ specs:
   - label: Number of measurements
     value: Three (length, width, height)
   - label: Production turnaround
-    value: Standard 4 weeks · Express 3 weeks · Priority Express 10–14 days
+    value: Standard 4 weeks · Express 3 weeks · Jump The Queue 10–14 days
 
 measuringGuidelines:
   - Stack your cushions the way you normally store them before measuring. The cover is made for the stacked pile, not for individual cushions laid flat.
