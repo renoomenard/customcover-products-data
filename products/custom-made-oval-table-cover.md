@@ -44,13 +44,13 @@ shortDescription:
 
 measurements:
   - id: m1
-    label: Length
+    label: "1"
     unit: cm
   - id: m2
-    label: Width
+    label: "2"
     unit: cm
   - id: m3
-    label: Height
+    label: "3"
     unit: cm
 
 measureHelp: Measure the longest point of the oval for Length and the widest point for Width. Height is from the ground to the tabletop. Do not add extra centimetres — the correct ease is built into production.

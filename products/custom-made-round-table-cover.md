@@ -44,10 +44,10 @@ shortDescription:
 
 measurements:
   - id: m1
-    label: Diameter
+    label: "1"
     unit: cm
   - id: m2
-    label: Height
+    label: "2"
     unit: cm
 
 measureHelp: Measure the diameter at the widest point of the tabletop surface from one outer edge to the other. Do not measure the base or pedestal. For height, measure from the ground to the top of the tabletop surface. Do not add extra centimetres — the correct drape allowance is built into the pattern.

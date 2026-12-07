@@ -44,13 +44,13 @@ shortDescription:
 
 measurements:
   - id: m1
-    label: Width
+    label: "1"
     unit: cm
   - id: m2
-    label: Depth
+    label: "2"
     unit: cm
   - id: m3
-    label: Height
+    label: "3"
     unit: cm
 
 measureHelp: Measure the longest dimension of the tabletop for width, and the shorter dimension for depth. Both measurements should be taken at the tabletop surface level. For height, measure from the floor to the top surface of the tabletop. Do not add extra centimetres — the correct drape allowance is built into the pattern.

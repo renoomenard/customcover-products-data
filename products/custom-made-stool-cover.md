@@ -48,13 +48,13 @@ shortDescription:
 
 measurements:
   - id: m1
-    label: Width
+    label: "1"
     unit: cm
   - id: m2
-    label: Depth
+    label: "2"
     unit: cm
   - id: m3
-    label: Height
+    label: "3"
     unit: cm
 
 measureHelp: Width is the widest point of the seat from side to side. Depth is the deepest point of the seat front to back. For a round stool, enter the diameter for both Width and Depth. Height is from the ground to the top of the seat, not the footrest ring. Do not include any back rest in the height if your stool has one. Contact us if your stool has a backrest and you want it included.

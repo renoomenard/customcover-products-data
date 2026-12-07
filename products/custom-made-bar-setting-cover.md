@@ -44,13 +44,22 @@ shortDescription:
 
 measurements:
   - id: m1
-    label: Width
+    label: "1"
     unit: cm
   - id: m2
-    label: Depth
+    label: "2"
     unit: cm
   - id: m3
-    label: Height
+    label: "3"
+    unit: cm
+  - id: m4
+    label: "4"
+    unit: cm
+  - id: m5
+    label: "5"
+    unit: cm
+  - id: m6
+    label: "6"
     unit: cm
 
 measureHelp: Width is the widest point of the setting with stools pushed in. Depth is the deepest point front to back. Height is from the ground to the top of the table surface. Do not add extra centimetres — the correct ease is built into production.

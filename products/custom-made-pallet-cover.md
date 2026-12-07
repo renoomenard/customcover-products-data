@@ -44,13 +44,13 @@ shortDescription:
 
 measurements:
   - id: m1
-    label: Length
+    label: "1"
     unit: cm
   - id: m2
-    label: Width
+    label: "2"
     unit: cm
   - id: m3
-    label: Height
+    label: "3"
     unit: cm
 
 measureHelp: Measure the full footprint of the pallet setup at its longest and widest points. If multiple pallets sit side by side, measure across all of them. Height runs from the ground to the top of whatever is stacked on the pallet — furniture, cushions, or goods. A standard pallet is 116 x 116 cm, but pallet furniture can be any size.

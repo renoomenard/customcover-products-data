@@ -44,10 +44,13 @@ shortDescription:
 
 measurements:
   - id: m1
-    label: Diameter
+    label: "1"
     unit: cm
   - id: m2
-    label: Length
+    label: "2"
+    unit: cm
+  - id: m3
+    label: "3"
     unit: cm
 
 measureHelp: Close the umbrella fully and wrap the canopy down tightly against the pole. Diameter is the measurement across the widest part of the bundled canopy — not the pole diameter. Length is the full length of the umbrella from the base of the pole to the tip at the top with the canopy folded down and attached.

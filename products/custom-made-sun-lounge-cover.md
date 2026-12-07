@@ -44,13 +44,13 @@ shortDescription:
 
 measurements:
   - id: m1
-    label: Length
+    label: "1"
     unit: cm
   - id: m2
-    label: Width
+    label: "2"
     unit: cm
   - id: m3
-    label: Height
+    label: "3"
     unit: cm
 
 measureHelp: Measure the full length from one end to the other including the headrest. Measure width at the widest point of the seat. For height, measure from the ground to the top of the backrest with it in the upright position, or in the position you normally store the lounger. Do not add extra centimetres — the correct ease is already built into the pattern.

@@ -55,6 +55,9 @@ measurements:
   - id: m4
     label: "4"
     unit: cm
+  - id: m5
+    label: "5"
+    unit: cm
 
 measureHelp: Measure the width at the widest point of the seat pod from side to side. Measure the depth from the front of the seat to the back at the deepest point. For height, measure from the bottom of the pod to the top. Do not include the hanging rope, chain, or the A-frame stand in your measurements — measure the chair pod only. Do not add extra centimetres.
 
