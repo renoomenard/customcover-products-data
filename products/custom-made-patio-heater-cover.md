@@ -56,7 +56,7 @@ measurements:
     label: "4"
     unit: cm
 
-measureHelp: Diameter is the widest point of the heater, which is almost always the mushroom reflector head at the top. Measure across the widest point of the head from edge to edge. Height is from the ground to the very top of the heater. Always allow the heater to cool for at least one hour after use before fitting the cover.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure the reflector head at its widest point. Let the heater cool for at least an hour before you cover it. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 300.00

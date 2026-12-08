@@ -53,7 +53,7 @@ measurements:
     label: "3"
     unit: cm
 
-measureHelp: Close the umbrella fully and wrap the canopy down tightly against the pole. Diameter is the measurement across the widest part of the bundled canopy — not the pole diameter. Length is the full length of the umbrella from the base of the pole to the tip at the top with the canopy folded down and attached.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Close the umbrella and wrap the canopy tight against the pole first, then measure it closed. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 300.00

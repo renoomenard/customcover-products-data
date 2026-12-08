@@ -59,7 +59,7 @@ measurements:
     label: "5"
     unit: cm
 
-measureHelp: Measure the width at the widest point of the seat pod from side to side. Measure the depth from the front of the seat to the back at the deepest point. For height, measure from the bottom of the pod to the top. Do not include the hanging rope, chain, or the A-frame stand in your measurements — measure the chair pod only. Do not add extra centimetres.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure the seat pod only, not the ropes, chains or stand. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 700.00

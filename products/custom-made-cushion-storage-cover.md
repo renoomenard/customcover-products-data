@@ -53,7 +53,7 @@ measurements:
     label: "3"
     unit: cm
 
-measureHelp: Stack your cushions in the way you normally store them, then measure the pile. Length is the longest cushion length or the longest dimension of the stack. Width is the widest point of the pile. Height is the total height from the ground to the top of the stack. If cushions are different widths, use the widest point.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Stack the cushions the way you normally store them, then measure the whole stack at its widest points. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 200.00

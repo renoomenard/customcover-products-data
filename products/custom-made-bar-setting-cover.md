@@ -62,7 +62,7 @@ measurements:
     label: "6"
     unit: cm
 
-measureHelp: Width is the widest point of the setting with stools pushed in. Depth is the deepest point front to back. Height is from the ground to the top of the table surface. Do not add extra centimetres — the correct ease is built into production.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Push the stools in under the table first, and measure at the widest points. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 350.00

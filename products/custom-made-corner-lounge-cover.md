@@ -68,7 +68,7 @@ measurements:
     label: "8"
     unit: cm
 
-measureHelp: Enter the exact measurements of your furniture in centimetres. Do not add extra cm — the correct ease is built in during production. Measurements 4 and 5 are the depth of the lounge, taken at the deepest section.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Set the lounge up the way it normally sits, then measure at the widest and deepest points. Don't add extra centimetres. We build the right amount of ease into every cover.
 measureHelpLink:
   url: https://youtu.be/sNuYeDaARF0
   label: How to measure depth

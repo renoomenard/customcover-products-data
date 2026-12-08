@@ -56,7 +56,7 @@ measurements:
     label: "4"
     unit: cm
 
-measureHelp: Width is from the outside of one armrest to the outside of the other. Depth is front to back at the deepest point. Height is from the ground to the top of the back. Do not add extra centimetres — the correct ease is built into production.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure at the widest points, including the armrests, and up to the top of the backrest. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 250.00

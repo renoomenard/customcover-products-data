@@ -62,7 +62,7 @@ measurements:
     label: "6"
     unit: cm
 
-measureHelp: Measure the widest and deepest points of your BBQ including side shelves or handles. Measure height from the ground (or from the base of the unit if it sits on a trolley) to the highest fixed point. Do not add extra cm — the correct ease is built in during production.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure at the widest points, including side shelves and handles. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 400.00

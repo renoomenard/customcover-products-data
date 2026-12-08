@@ -71,7 +71,7 @@ measurements:
     label: "9"
     unit: cm
 
-measureHelp: Measure the bounding rectangle of your pizza oven dome. Width is the widest point of the dome from side to side. Depth is the deepest point from front to back. Height is from the base of the oven body (not the stand) to the peak of the dome, including the chimney flue if it is a fixed part of the oven. Do not add extra centimetres — production ease is built in.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure the oven from its base, not the stand, and include the flue if it is fixed to the oven. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 300.00

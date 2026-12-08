@@ -53,7 +53,7 @@ measurements:
     label: "3"
     unit: cm
 
-measureHelp: Measure the diameter at the widest point of the daybed base or mattress. If the base flares out wider than the mattress, use the base measurement. For height, measure from the ground to the top of the canopy or backrest in its normal storage position. Do not add extra centimetres — the correct ease is built into the pattern.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. If the base is wider than the mattress, measure the base. Measure the canopy in its normal stored position. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 400.00

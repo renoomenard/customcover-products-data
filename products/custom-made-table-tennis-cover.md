@@ -62,7 +62,7 @@ measurements:
     label: "6"
     unit: cm
 
-measureHelp: Measure the table in its flat playing position with the net removed. Length is the long side of the table surface. Width is the short side. Height is from the ground to the playing surface — the top of the table. A standard table tennis table is approximately 274 x 152 cm with a playing height of 76 cm, but measure yours directly as sizes vary between brands and models.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Take the net off and set the table flat before you measure. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 250.00

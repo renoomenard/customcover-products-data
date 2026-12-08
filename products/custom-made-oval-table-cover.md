@@ -53,7 +53,7 @@ measurements:
     label: "3"
     unit: cm
 
-measureHelp: Measure the longest point of the oval for Length and the widest point for Width. Height is from the ground to the tabletop. Do not add extra centimetres — the correct ease is built into production.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure the table top at the longest and widest points of the oval. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 400.00

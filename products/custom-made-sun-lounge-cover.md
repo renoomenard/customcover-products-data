@@ -53,7 +53,7 @@ measurements:
     label: "3"
     unit: cm
 
-measureHelp: Measure the full length from one end to the other including the headrest. Measure width at the widest point of the seat. For height, measure from the ground to the top of the backrest with it in the upright position, or in the position you normally store the lounger. Do not add extra centimetres — the correct ease is already built into the pattern.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Include the headrest, and set the backrest in the position you normally store it. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 300.00

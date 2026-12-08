@@ -65,7 +65,7 @@ measurements:
     label: "7"
     unit: cm
 
-measureHelp: Length is the straight-line (chord) distance from one end of the lounge to the other, not measured following the curve. Depth is taken at the deepest point, usually the centre of the arc. Height is from the floor to the top of the cushions. Do not add extra centimetres.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure end to end in a straight line, not along the curve. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 990.00

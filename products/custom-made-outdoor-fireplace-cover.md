@@ -74,7 +74,7 @@ measurements:
     label: "10"
     unit: cm
 
-measureHelp: Width and Depth are the widest and deepest points of the unit at its broadest section. Height is from the ground to the top of the main body — do not include a chimney pipe or flue that extends well above the unit. Do not add extra centimetres.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure at the widest points. Leave out a flue or chimney that rises well above the unit. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 300.00

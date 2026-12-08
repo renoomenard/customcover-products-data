@@ -50,7 +50,7 @@ measurements:
     label: "2"
     unit: cm
 
-measureHelp: Measure the diameter at the widest point of the tabletop surface from one outer edge to the other. Do not measure the base or pedestal. For height, measure from the ground to the top of the tabletop surface. Do not add extra centimetres — the correct drape allowance is built into the pattern.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure across the table top edge, not the base or centre post. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 400.00

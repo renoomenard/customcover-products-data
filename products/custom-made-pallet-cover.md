@@ -53,7 +53,7 @@ measurements:
     label: "3"
     unit: cm
 
-measureHelp: Measure the full footprint of the pallet setup at its longest and widest points. If multiple pallets sit side by side, measure across all of them. Height runs from the ground to the top of whatever is stacked on the pallet — furniture, cushions, or goods. A standard pallet is 116 x 116 cm, but pallet furniture can be any size.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. If several pallets sit side by side, measure across all of them, and include whatever sits on top. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 400.00

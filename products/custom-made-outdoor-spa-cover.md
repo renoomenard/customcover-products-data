@@ -59,7 +59,7 @@ measurements:
     label: "5"
     unit: cm
 
-measureHelp: Measure the outside of the spa cabinet. Width is the widest side of the unit. Depth is the deepest side front to back. Height is from the ground to the top lip of the cabinet, not including the inner lid or water cover. Measure the cabinet itself, not any steps or accessories placed alongside it.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure the outside of the spa cabinet only, not steps or anything sitting beside it. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 400.00

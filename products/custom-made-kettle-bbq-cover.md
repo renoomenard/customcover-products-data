@@ -68,7 +68,7 @@ measurements:
     label: "8"
     unit: cm
 
-measureHelp: Diameter is the widest point of the kettle body measured straight across, not including the legs. Height is from the ground (bottom of the legs) to the top of the lid knob in its fully closed position. Do not add extra centimetres — the correct ease is built in during production.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Close the lid first. Measure the bowl at its widest point and measure up to the top of the lid handle. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 350.00

@@ -62,7 +62,7 @@ measurements:
     label: "6"
     unit: cm
 
-measureHelp: Width and height are the full outside dimensions of the TV frame, not the screen size in inches. Depth is how far the TV protrudes from the wall including the mount arm — measure from the wall surface to the front face of the screen. This is typically 5 to 20 cm depending on the mount type.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure the outside edge of the TV, not the screen size in inches, and include how far the bracket sticks out from the wall. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 100.00

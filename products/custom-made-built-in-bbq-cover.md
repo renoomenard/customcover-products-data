@@ -59,7 +59,7 @@ measurements:
     label: "5"
     unit: cm
 
-measureHelp: Measure the BBQ head unit itself, not the surrounding bench or island. Width is the outer edge of the unit from left to right. Depth is front to back. Height is from the bench surface up to the highest point of the lid in its closed position. Do not add extra centimetres — the correct ease is built in during production.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure the BBQ unit only, not the bench around it, with the lid closed. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 300.00

@@ -62,7 +62,7 @@ measurements:
     label: "6"
     unit: cm
 
-measureHelp: Measure the full footprint of the setting as it sits in its normal arrangement. Width is side to side at the widest point, Depth is front to back at the deepest point, and Height is from the ground to the top of the tallest piece, usually the sofa back. Do not add extra centimetres.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Set the pieces up the way they normally sit, then measure the whole setting at its widest points. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 500.00

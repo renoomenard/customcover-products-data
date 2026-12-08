@@ -62,7 +62,7 @@ measurements:
     label: "6"
     unit: cm
 
-measureHelp: Measure your treadmill with the handlebars in their stored or folded position, whichever is how you normally leave the machine. Length runs from the front console end to the rear of the belt deck. Width is the widest point, usually across the belt or deck. Height is from the floor to the top of the console or highest point of the handlebars in stored position.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Fold the handrails into the position you normally leave them before you measure. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 300.00

@@ -53,7 +53,7 @@ measurements:
     label: "3"
     unit: cm
 
-measureHelp: Measure the longest dimension of the tabletop for width, and the shorter dimension for depth. Both measurements should be taken at the tabletop surface level. For height, measure from the floor to the top surface of the tabletop. Do not add extra centimetres — the correct drape allowance is built into the pattern.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure the table top at its outside edges. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 350.00

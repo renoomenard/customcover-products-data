@@ -60,7 +60,7 @@ measurements:
     label: "4"
     unit: cm
 
-measureHelp: Width is measured from the outside edge of one armrest to the outside edge of the other, or seat width if the chair has no armrests. Depth is front to back including any leg protrusion beyond the seat. Height is from the ground to the top of the chair back.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure at the widest points, including armrests and any legs that stick out. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 150.00

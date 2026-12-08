@@ -63,7 +63,7 @@ measurements:
     label: "5"
     unit: cm
 
-measureHelp: Measure the chair pod only, not the stand or hanging frame. Width is the widest point of the pod from side to side. Depth is front to back at the widest point. Height is from the bottom of the pod itself to the top of the pod. Do not include the hanging chains, base stand, or footrest in any measurement.
+measureHelp: Measure along each numbered line in the picture and enter it in the box with the same number, in cm. Measure the chair itself only, not the hanging chain, stand or footrest. Don't add extra centimetres. We build the right amount of ease into every cover.
 
 pricing:
   basePrice: 450.00
